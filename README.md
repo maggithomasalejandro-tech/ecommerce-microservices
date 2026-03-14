@@ -104,4 +104,4 @@ POST /api/orders?userId=1&productId=1&quantity=2&productPrice=999.99
 
 ## Author
 
-Thomas Maggi — [GitHub](https://github.com/maggithomasalejandro-tech) · [LinkedIn](https://linkedin.com/in//thomas-maggi/)
+Thomas Alejandro Maggi — [GitHub](https://github.com/maggithomasalejandro-tech) · [LinkedIn](https://www.linkedin.com/in/thomas-maggi/)
